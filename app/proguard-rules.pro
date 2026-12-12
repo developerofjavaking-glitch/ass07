@@ -1,0 +1,5 @@
+-keep class raigen.audiovoicechanger.backgrod.engine.RootInjector { *; }
+-keep class raigen.audiovoicechanger.backgrod.engine.ShizukuAudioService { *; }
+-keep class raigen.audiovoicechanger.backgrod.IShizukuAudioService** { *; }
+-keep class raigen.audiovoicechanger.backgrod.engine.AudioPolicyHelper { *; }
+-keep class raigen.audiovoicechanger.backgrod.engine.ShellContextWrapper { *; }

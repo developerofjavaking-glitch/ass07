@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RAIGEN AudixFF</string>
+    <string name="app_subtitle">Studio Voice Changer &amp; Audio Engine</string>
+    <string name="nav_audio">Audio</string>
+    <string name="nav_youtube">Web</string>
+    <string name="nav_clips">Clips</string>
+    <string name="nav_engine">Voice</string>
+    <string name="nav_setup">Setup</string>
+    <string name="no_internet_title">No Internet Connection</string>
+    <string name="no_internet_desc">Online features pause while offline. Local Audio, Voice Changer, and Shizuku/Root Engine stay ready.</string>
+    <string name="retry_connection">Retry Connection</string>
+    <string name="overlay_channel_name">RAIGEN Floating Studio</string>
+    <string name="overlay_notif_title">RAIGEN AudixFF Studio Active</string>
+    <string name="overlay_notif_text">Tap to open floating voice &amp; soundboard controller</string>
+</resources>
